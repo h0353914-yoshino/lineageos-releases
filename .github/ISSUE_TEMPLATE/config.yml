@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: XDA thread (questions, install help)
+    url: https://xdaforums.com/t/rom-17-4-19-lineageos-24-0-unofficial-2026-12-01.4810834/
+    about: install questions and general chat go here
+  - name: Kernel source
+    url: https://github.com/h0353914-yoshino/android_kernel_sony_msm8998
+    about: kernel bugs can go on the kernel repo
