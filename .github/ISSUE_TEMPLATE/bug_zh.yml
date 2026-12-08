@@ -1,0 +1,67 @@
+name: 問題回報（中文）(優先)
+description: 有東西壞掉或運作不正常
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感謝回報！請先看看[目前的 issue](../../issues)，問題可能已經有人回報過。
+        log 最有幫助：問題發生後立刻執行 `adb bugreport` 是最理想的。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 問題類別
+      options: [相機, "行動網路 / VoLTE / 簡訊", Wi-Fi, 藍牙, 電池 / 電源, "音訊 / 通話", 顯示 / 介面, "儲存空間 / 內部儲存 SD 卡", KernelSU / root, Xperia Parts, 其他]
+    validations: { required: true }
+  - type: dropdown
+    id: device
+    attributes:
+      label: 機型
+      options: ["G8341","G8342","SO-01K","SOV36","701SO", 其他]
+    validations: { required: true }
+  - type: input
+    id: build
+    attributes:
+      label: ROM 版本
+      description: 設定 > 關於手機 > Android 版本 > LineageOS 版本（或發布日期，例如 2026-10-19）
+    validations: { required: true }
+  - type: input
+    id: firmware
+    attributes:
+      label: 原廠韌體版本 + 電信業者
+      description: 刷 ROM 之前用的原廠韌體（例如 47.2.A.11.228 CustomizedUS），以及你的電信業者和國家
+  - type: dropdown
+    id: install
+    attributes:
+      label: 安裝方式
+      options: [全新安裝（清除資料）, 直接覆蓋 / 更新, 不確定]
+  - type: checkboxes
+    id: extras
+    attributes:
+      label: 有沒有特殊情況？
+      options:
+        - label: 已 root（KernelSU / Magisk / 模組）
+        - label: 有 App 安裝在設為內部儲存的 SD 卡上
+        - label: 有安裝 microG / Google 應用程式
+  - type: textarea
+    id: what
+    attributes:
+      label: 發生了什麼
+      description: 你預期的結果，以及實際發生的狀況
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: 重現步驟
+      placeholder: "1. ...\n2. ..."
+    validations: { required: true }
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log
+      description: 附上 bugreport 的 zip 檔，或貼上問題發生前後的 `adb logcat -b all`
+      render: shell
+  - type: textarea
+    id: more
+    attributes:
+      label: 截圖 / 其他資訊

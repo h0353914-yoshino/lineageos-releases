@@ -1,4 +1,4 @@
-name: Bug report
+name: Bug report (English)
 description: something broken or not working right
 labels: ["bug", "needs-triage"]
 body:
