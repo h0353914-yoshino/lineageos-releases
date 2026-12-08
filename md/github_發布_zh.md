@@ -1,6 +1,9 @@
-首次 GitHub 發布。適用於 Sony Xperia XZ1 (Poplar)。
+適用於 Sony Xperia XZ1 (Poplar)。
 
 ## 本版變更
-- 修復相機錄影畫面損毀
-- 新增 OTA 更新
-- 修正 SIM 卡偵測機制
+- 修復切換鏡頭時相機閃退
+- 修復相機變焦只能用 8 倍
+- 新增支援 exFAT 格式的 SD 卡
+- 修復 USB OTG 偵測不到隨身碟
+- 修復國際版機型 NFC 無法使用
+- 修復部分機型藍牙無法開啟
