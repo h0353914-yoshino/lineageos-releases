@@ -17,7 +17,7 @@ body:
     id: device
     attributes:
       label: Device
-      options: ["G8441 (XZ1 Compact)", "SO-02K (docomo)", Other]
+      options: ["G8341","G8342","SO-01K","SOV36","701SO", Other]
     validations: { required: true }
   - type: input
     id: build
