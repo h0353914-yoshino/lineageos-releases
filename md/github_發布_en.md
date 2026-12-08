@@ -1,6 +1,9 @@
-First GitHub release. For the Sony Xperia XZ1 (Poplar).
+For the Sony Xperia XZ1 (Poplar).
 
 ## Changes in this release
-- Fixed corrupted picture in camera video recording
-- Added OTA updates
-- Fixed the SIM card detection mechanism
+- Fixed camera crash when switching between lenses
+- Fixed camera zoom only working at 8x
+- Added support for exFAT-formatted SD cards
+- Fixed USB OTG not detecting USB flash drives
+- Fixed NFC on international devices
+- Fixed Bluetooth failing to turn on on some devices
