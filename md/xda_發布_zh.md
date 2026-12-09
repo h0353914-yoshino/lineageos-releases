@@ -43,7 +43,7 @@
 
 ## 下載
 - ROM：https://github.com/h0353914-yoshino/lineageos-releases/releases
-- Recovery（OrangeFox）：https://sourceforge.net/projects/sony-xperia-xz1-evolution-x/files/OrangeFox/poplar/
+- Recovery（OrangeFox）：https://github.com/h0353914-yoshino/lineageos-releases/releases/tag/orangefox-R12.0-20261208
 - GApps：如有需要，推薦使用 NikGapps：https://nikgapps.com/downloads 。最好在第一次開機前刷入
 
 ## 原始碼
