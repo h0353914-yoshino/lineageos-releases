@@ -43,7 +43,7 @@ This is my first release on XDA, so please talk to me if you have any questions.
 
 ## Downloads
 - ROM: https://github.com/h0353914-yoshino/lineageos-releases/releases
-- Recovery (OrangeFox): https://github.com/h0353914-yoshino/lineageos-releases/releases/tag/orangefox-R12.0-20261208
+- Recovery (OrangeFox): https://github.com/h0353914-yoshino/lineageos-releases/releases/tag/orangefox-R12.0-20261212
 - GApps: if you need them, I recommend NikGapps: https://nikgapps.com/downloads . It is best to flash it before the first boot
 
 ## Source code
