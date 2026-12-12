@@ -75,4 +75,4 @@ If you find any issue, please report it promptly. I need log files to fix any pr
 
 ## Version
 - Status: Stable
-- Current stable version: 2026/12/06
+- Current stable version: 2026/12/09
