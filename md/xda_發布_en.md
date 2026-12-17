@@ -17,6 +17,20 @@ This is my first release on XDA, so please talk to me if you have any questions.
 - Includes KernelSU-Next
 - Automatic NFC version detection: Japanese and international versions
 - Linux kernel: 4.19.325
+- Performance tuning (adjust the CPU and GPU voltage-frequency curves)
+
+## Performance tuning (test app)
+**This is a test app.** It is under Settings > System > Performance tuning and lets you adjust the CPU and GPU voltage-frequency curves.
+
+Presets:
+- Stock: stock voltage and frequency
+- Power saving (no overclock): undervolt only, no overclock (default)
+- Power saving (undervolt and overclock): undervolt and enable the overclock
+- Custom: drag the points on the curves to adjust the voltage point by point
+
+Notes:
+- Behavior and interface may change later
+- If you run into display errors or crashes, try switching back to the Stock preset
 
 ## Tested and working
 - Camera: Sony stock camera, including 960 fps super slow motion
