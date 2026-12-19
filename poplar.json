@@ -1,5 +1,20 @@
 [
   {
+    "datetime": 1797572312,
+    "files": [
+      {
+        "filename": "lineage-24.0-20261218-UNOFFICIAL-poplar.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 37,
+        "sha256": "de9836d2a6b487f4f405e5b3e62f51b4bafe18ab19f6b694ad42ec93fb68ba28",
+        "size": 1213950374,
+        "url": "https://github.com/h0353914-yoshino/lineageos-releases/releases/download/lineage-24.0-20261218/lineage-24.0-20261218-UNOFFICIAL-poplar.zip"
+      }
+    ],
+    "type": "UNOFFICIAL",
+    "version": "24.0"
+  },
+  {
     "datetime": 1797483457,
     "files": [
       {
