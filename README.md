@@ -2,6 +2,8 @@
 
 [English](#english) | [中文](#中文)
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/I1N52CTZ4B)
+
 ---
 
 ## English
