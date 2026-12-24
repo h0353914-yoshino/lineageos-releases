@@ -60,6 +60,9 @@
 - Recovery（OrangeFox）：https://github.com/h0353914-yoshino/lineageos-releases/releases/tag/orangefox-R12.0-20261212
 - GApps：如有需要，推薦使用 NikGapps：https://nikgapps.com/downloads 。最好在第一次開機前刷入
 
+## 贊助
+如果你喜歡這個 ROM，可以到 Ko-fi 贊助我：https://ko-fi.com/I1N52CTZ4B
+
 ## 原始碼
 - 核心：https://github.com/h0353914-yoshino/android_kernel_sony_msm8998/tree/lineage-24.0
 - Device tree（poplar）：https://github.com/h0353914-yoshino/android_device_sony_poplar/tree/lineage-24.0
@@ -89,4 +92,5 @@ h0353914、log1cs、ederekun、jpark7420（OTA 更新）
 
 ## 版本
 - 狀態：穩定版
-- 目前穩定版：2026/12/09
+- 目前穩定版：2026/12/18
+- 目前測試版：2026/12/24

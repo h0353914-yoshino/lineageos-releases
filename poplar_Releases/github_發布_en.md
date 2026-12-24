@@ -1,7 +1,7 @@
 For the Sony Xperia XZ1 (Poplar).
 
 ## Changes in this release
-- Fixed a system crash when reading NFC cards on Japanese models
-- Fixed the camera crashing when switching between the front and rear cameras in video mode
-- Fixed random camera crashes when taking a photo while recording
-- Fixed the camera crashing when opening "Help" from the menu
+- Added OpenEUICC (physical eSIM management app)
+- Fixed background-app memory compaction not working
+- Fixed the panorama camera showing only the share button after tapping the thumbnail
+- Fixed the phone rebooting by itself while charging powered off
