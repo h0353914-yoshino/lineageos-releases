@@ -18,6 +18,7 @@ This is my first release on XDA, so please talk to me if you have any questions.
 - Automatic NFC version detection: Japanese and international versions
 - Linux kernel: 4.19.325
 - Performance tuning (adjust the CPU and GPU voltage-frequency curves)
+- OpenEUICC (physical eSIM card management app)
 
 ## Performance tuning (test app)
 **This is a test app.** It is under Settings > System > Performance tuning and lets you adjust the CPU and GPU voltage-frequency curves.
@@ -60,6 +61,9 @@ Notes:
 - Recovery (OrangeFox): https://github.com/h0353914-yoshino/lineageos-releases/releases/tag/orangefox-R12.0-20261212
 - GApps: if you need them, I recommend NikGapps: https://nikgapps.com/downloads . It is best to flash it before the first boot
 
+## Donate
+If you like this ROM, you can support me on Ko-fi: https://ko-fi.com/I1N52CTZ4B
+
 ## Source code
 - Kernel: https://github.com/h0353914-yoshino/android_kernel_sony_msm8998/tree/lineage-24.0
 - Device tree (poplar): https://github.com/h0353914-yoshino/android_device_sony_poplar/tree/lineage-24.0
@@ -89,4 +93,4 @@ If you find any issue, please report it promptly. I need log files to fix any pr
 
 ## Version
 - Status: Stable
-- Current stable version: 2026/12/09
+- Current stable version: 2026/12/24

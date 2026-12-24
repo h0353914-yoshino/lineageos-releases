@@ -18,6 +18,7 @@
 - 自動偵測 NFC 版本：日版與國際版
 - Linux 核心：4.19.325
 - 效能調校（調整 CPU、GPU 的電壓頻率曲線）
+- OpenEUICC（實體 eSIM 卡管理 app）
 
 ## 效能調校
 **這是測試版 app。** 入口在設定 > 系統 > 效能調校，可調整 CPU、GPU 的電壓頻率曲線。
@@ -60,6 +61,9 @@
 - Recovery（OrangeFox）：https://github.com/h0353914-yoshino/lineageos-releases/releases/tag/orangefox-R12.0-20261212
 - GApps：如有需要，推薦使用 NikGapps：https://nikgapps.com/downloads 。最好在第一次開機前刷入
 
+## 贊助
+如果你喜歡這個 ROM，可以到 Ko-fi 贊助我：https://ko-fi.com/I1N52CTZ4B
+
 ## 原始碼
 - 核心：https://github.com/h0353914-yoshino/android_kernel_sony_msm8998/tree/lineage-24.0
 - Device tree（poplar）：https://github.com/h0353914-yoshino/android_device_sony_poplar/tree/lineage-24.0
@@ -89,4 +93,4 @@ h0353914、log1cs、ederekun、jpark7420（OTA 更新）
 
 ## 版本
 - 狀態：穩定版
-- 目前穩定版：2026/12/09
+- 目前穩定版：2026/12/24
